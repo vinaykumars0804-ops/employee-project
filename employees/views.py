@@ -51,7 +51,6 @@ def add_employee(request):
     return render(request, 'add.html')
 
 # Edit Employee
-
 @login_required
 def edit_employee(request, id):
     emp = Employee.objects.get(id=id)

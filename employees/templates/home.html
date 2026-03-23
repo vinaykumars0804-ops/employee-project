@@ -1,0 +1,17 @@
+<h2>Employees</h2>
+
+<h3>Welcome {{ request.user.username }}</h3>
+
+<a href="/add/">Add Employee</a>
+<br><br>
+
+{% for i in data %}
+<p>
+{{i.name}} - {{i.Designation}} - {{i.Salary}}
+
+<a href="/edit/{{i.id}}">Edit</a>
+<a href="/delete/{{i.id}}">Delete</a>
+</p>
+{% endfor %}
+
+<a href="/logout/">Logout</a>

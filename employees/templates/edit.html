@@ -1,0 +1,8 @@
+<form method="post">
+{% csrf_token %}
+<input name="name" value="{{emp.name}}">
+<input name="email" value="{{emp.email}}">
+<input name="Designation" value="{{emp.Designation}}">
+<input name="Salary" value="{{emp.Salary}}">
+<button>Update</button>
+</form>
